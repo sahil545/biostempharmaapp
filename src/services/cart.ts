@@ -1,7 +1,7 @@
 import { getAccessToken } from "./auth";
 import type { CartItem } from "@/contexts/CartContext";
 
-const API_BASE_URL = "https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1";
+const API_BASE_URL = "https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1";
 
 // API payload item (without price field)
 export interface CartItemPayload {

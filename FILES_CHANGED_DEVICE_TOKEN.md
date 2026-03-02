@@ -20,7 +20,7 @@ FCM device token registration has been implemented. The app now automatically re
 
 **API Endpoint:**
 ```
-POST https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/user/register-device
+POST https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/user/register-device
 ```
 
 **Full File Path:**

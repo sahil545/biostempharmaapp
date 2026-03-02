@@ -99,7 +99,7 @@ export function MobileHeader({ onLoginClick, onRegisterClick, onLogoutSuccess }:
 						<SheetHeader>
 							<div className="flex items-center justify-center">
 								<img
-									src="https://bioraizapp.bioversalremedies.com/wp-content/themes/orangebio/images/logo.png"
+									src="https://biostempharmaapp.bioversalremedies.com/wp-content/themes/orangebio/images/logo.png"
 									alt="Orange Biotech Logo"
 									className="h-16 w-auto object-contain"
 									onError={(e) => {

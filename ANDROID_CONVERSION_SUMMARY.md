@@ -108,7 +108,7 @@ POST /wp-json/ogb/v1/po/request
 GET  /wp-json/ogb/v1/products
 ```
 
-**Backend**: `https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1`
+**Backend**: `https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1`
 
 No changes needed to your WordPress backend!
 

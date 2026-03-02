@@ -4,7 +4,7 @@
 Successfully integrated WordPress REST API for user registration into the pharmaceutical mobile application.
 
 ## API Details
-- **Endpoint**: `POST https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/orangebioUserRegister`
+- **Endpoint**: `POST https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/orangebioUserRegister`
 - **Method**: POST
 - **Content-Type**: application/json
 

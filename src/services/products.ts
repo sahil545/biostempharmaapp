@@ -34,7 +34,7 @@ export interface SearchProductsResponse {
 	products: Product[];
 }
 
-const API_BASE_URL = "https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1";
+const API_BASE_URL = "https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1";
 
 // Fetch all products with optional pagination and category filtering
 export async function getAllProducts(

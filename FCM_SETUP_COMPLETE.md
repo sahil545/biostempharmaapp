@@ -119,7 +119,7 @@ New: in.orangebiotech.app ✅
 
 ### Backend API Endpoint
 ```
-POST https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register
+POST https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register
 
 Payload:
 {

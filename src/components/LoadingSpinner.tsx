@@ -13,7 +13,7 @@ const sizeMap = {
 export function LoadingSpinner({ size = "md", className = "" }: LoadingSpinnerProps) {
 	return (
 		<img
-			src="https://bioraizapp.bioversalremedies.com/wp-content/themes/orangebio/images/orange-loader.gif"
+			src="https://biostempharmaapp.bioversalremedies.com/wp-content/themes/orangebio/images/orange-loader.gif"
 			alt="Loading..."
 			className={`${sizeMap[size]} ${className}`}
 		/>

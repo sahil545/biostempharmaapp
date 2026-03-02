@@ -9,7 +9,7 @@ export interface BannersResponse {
 	data: Banner[];
 }
 
-const API_BASE_URL = "https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1";
+const API_BASE_URL = "https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1";
 
 // Fetch home banners
 export async function getHomeBanners(): Promise<BannersResponse> {

@@ -115,13 +115,13 @@ function App() {
 		{
 			name: "Coskin Care",
 			subtitle: "Derma Care Division",
-			image: "https://bioraizapp.bioversalremedies.com/wp-content/themes/orangebio/images/coskincare.jpg",
+			image: "https://biostempharmaapp.bioversalremedies.com/wp-content/themes/orangebio/images/coskincare.jpg",
 			bgColor: "bg-pink-50",
 		},
 		{
 			name: "Koro Lifecare",
 			subtitle: "Cardiac & Diabetic Division",
-			image: "https://bioraizapp.bioversalremedies.com/wp-content/themes/orangebio/images/korolifecare.jpg",
+			image: "https://biostempharmaapp.bioversalremedies.com/wp-content/themes/orangebio/images/korolifecare.jpg",
 			bgColor: "bg-blue-50",
 		},
 	];

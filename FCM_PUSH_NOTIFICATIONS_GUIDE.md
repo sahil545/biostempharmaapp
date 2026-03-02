@@ -32,7 +32,7 @@ Your **Orange Biotech** Android app now has **Firebase Cloud Messaging (FCM)** p
 
 ### 5. **FCM Token Management**
 - ✅ Token automatically generated on app launch
-- ✅ Token sent to backend API: `https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register`
+- ✅ Token sent to backend API: `https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register`
 - ✅ Token stored in localStorage for debugging
 - ✅ Token accessible via `pushNotificationService.getToken()`
 

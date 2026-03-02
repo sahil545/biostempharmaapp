@@ -1,6 +1,6 @@
 import { getAccessToken } from "./auth";
 
-const API_BASE_URL = "https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1";
+const API_BASE_URL = "https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1";
 
 export interface OrderItem {
 	id: number;

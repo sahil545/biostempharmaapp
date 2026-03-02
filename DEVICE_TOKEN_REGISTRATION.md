@@ -27,7 +27,7 @@ This is **required** for push notifications to work when:
 
 **API Endpoint:**
 ```
-POST https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/user/register-device
+POST https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/user/register-device
 ```
 
 **Request Body:**

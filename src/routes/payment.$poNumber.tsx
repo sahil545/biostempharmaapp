@@ -235,7 +235,7 @@ function PaymentPage() {
 								</div>
 								<div className="flex justify-center mt-4">
 									<img
-										src="https://bioraizapp.bioversalremedies.com/wp-content/themes/orangebio/images/orange_scanner.jpg"
+										src="https://biostempharmaapp.bioversalremedies.com/wp-content/themes/orangebio/images/orange_scanner.jpg"
 										alt="Orange Biotech UPI QR Code"
 										className="w-180 h-40 object-contain rounded-lg border border-blue-200"
 									/>

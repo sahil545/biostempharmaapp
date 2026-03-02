@@ -110,7 +110,7 @@ Check google-services.json:
 ────────────────────────────────────────────────────────────────
 
 Token Registration (Automatic):
-  POST https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register
+  POST https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register
 
   Headers:
     Authorization: Bearer <jwt_token>

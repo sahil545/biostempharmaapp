@@ -15,7 +15,7 @@ interface RegisterDeviceTokenResponse {
   message: string;
 }
 
-const API_URL = 'https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/user/register-device';
+const API_URL = 'https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/user/register-device';
 const MAX_RETRIES = 3;
 const RETRY_DELAY = 5000; // 5 seconds
 

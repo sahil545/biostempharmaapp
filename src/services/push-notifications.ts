@@ -111,7 +111,7 @@ class PushNotificationService {
    */
   private async sendTokenToBackend(token: string): Promise<void> {
     try {
-      const response = await fetch('https://bioraizapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register', {
+      const response = await fetch('https://biostempharmaapp.bioversalremedies.com/wp-json/ogb/v1/fcm/register', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
